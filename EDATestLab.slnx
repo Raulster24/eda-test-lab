@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Consumer/">
+    <Project Path="src/Consumer/EDATestLab.Consumer.csproj" />
+  </Folder>
+  <Folder Name="/src/Contracts/">
+    <Project Path="src/Contracts/EDATestLab.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/src/Producer/">
+    <Project Path="src/Producer/EDATestLab.Producer.csproj" />
+  </Folder>
+</Solution>
